@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Diseño de una sola fila de mi lista. Uso LinearLayout horizontal para poner los 4 elementos en línea -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:paddingVertical="10dp"
+    android:paddingHorizontal="4dp">
+
+    <!-- Botón de Play a la izquierda. Le quito el fondo gris con selectableItemBackgroundBorderless
+         y uso el ícono nativo de Android teñido de blanco -->
+    <ImageButton
+        android:id="@+id/btnPlay"
+        android:layout_width="44dp"
+        android:layout_height="44dp"
+        android:background="?android:attr/selectableItemBackgroundBorderless"
+        android:contentDescription="Reproducir"
+        android:src="@android:drawable/ic_media_play"
+        android:tint="#FFFFFF" />
+
+    <!-- Nombre del tono. Le pongo ancho en 0dp y weight en 1 para que ocupe todo el espacio sobrante
+         y empuje los botones de compartir y bluetooth hasta el borde derecho -->
+    <TextView
+        android:id="@+id/tvNombreRingtone"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:layout_marginStart="12dp"
+        android:text="Ringtone 1"
+        android:textColor="#FFFFFF"
+        android:textSize="17sp" />
+
+    <!-- Botón visual para Compartir en blanco -->
+    <ImageButton
+        android:id="@+id/btnCompartir"
+        android:layout_width="44dp"
+        android:layout_height="44dp"
+        android:background="?android:attr/selectableItemBackgroundBorderless"
+        android:contentDescription="Compartir"
+        android:src="@android:drawable/ic_menu_share"
+        android:tint="#FFFFFF" />
+
+    <!-- Botón visual para Bluetooth en blanco con un pequeño margen a su izquierda -->
+    <ImageButton
+        android:id="@+id/btnBluetooth"
+        android:layout_width="44dp"
+        android:layout_height="44dp"
+        android:layout_marginStart="4dp"
+        android:background="?android:attr/selectableItemBackgroundBorderless"
+        android:contentDescription="Enviar por Bluetooth"
+        android:src="@android:drawable/stat_sys_data_bluetooth"
+        android:tint="#FFFFFF" />
+
+</LinearLayout>

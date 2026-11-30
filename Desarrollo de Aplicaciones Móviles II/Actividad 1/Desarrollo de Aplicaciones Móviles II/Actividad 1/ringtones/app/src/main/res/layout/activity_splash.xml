@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Este es el diseño de la pantalla que se utiliza cuando arranca la aplicación -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#000000"
+    android:gravity="center"
+    android:orientation="vertical">
+
+    <!-- Título principal: JLNL -->
+    <TextView
+        android:id="@+id/tvTitulo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="JLNL"
+        android:textColor="#FFFFFF"
+        android:textSize="56sp"
+        android:textStyle="bold"
+        android:letterSpacing="0.15"
+        android:alpha="0"
+        tools:alpha="1" />
+
+    <!-- Subtítulo: Ringtones -->
+    <TextView
+        android:id="@+id/tvSubtitulo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="Ringtones"
+        android:textColor="#CCCCCC"
+        android:textSize="20sp"
+        android:letterSpacing="0.2"
+        android:alpha="0"
+        tools:alpha="1" />
+
+</LinearLayout>

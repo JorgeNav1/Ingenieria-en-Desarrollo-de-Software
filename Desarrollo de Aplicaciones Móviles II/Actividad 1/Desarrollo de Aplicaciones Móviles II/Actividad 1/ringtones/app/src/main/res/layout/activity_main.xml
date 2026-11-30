@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Aquí lo que se tiene es el diseño de la pantalla Main, la cual tendrá la lista
+de ringtones -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#000000"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <!-- Esta parte indica el logo, centrado en la parte superior-->
+    <ImageView
+        android:id="@+id/ivLogo"
+        android:layout_width="90dp"
+        android:layout_height="90dp"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="12dp"
+        android:contentDescription="Logo JLNL Ringtones"
+        android:src="@mipmap/ic_launcher" />
+
+    <!-- Aquí el mensaje abajo del logo-->
+    <TextView
+        android:id="@+id/tvMensaje"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:layout_marginBottom="20dp"
+        android:gravity="center"
+        android:text="Selecciona tu ringtone favorito para escucharlo o compartirlo"
+        android:textColor="#CCCCCC"
+        android:textSize="15sp" />
+
+    <!-- Este es un contenedor o una lista para los audios -->
+    <ListView
+        android:id="@+id/lvRingtones"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:divider="#222222"
+        android:dividerHeight="1dp" />
+
+</LinearLayout>
