@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Este archivo le indica a FileProvider, (componente de Android) qué carpetas internas tiene
+permiso de compartir, que la memoria cache apunte a la carpeta temporal y poder compartir lo
+que esté dentro de esa carpeta-->
+<paths>
+    <cache-path
+        name="audios_compartidos"
+        path="audios_compartidos/" />
+</paths>
